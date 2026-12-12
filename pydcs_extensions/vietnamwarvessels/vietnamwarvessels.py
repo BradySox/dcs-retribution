@@ -95,9 +95,9 @@ class WeaponsVWV:
         "weight": 10,
     }
     Tiny_Tim = {
-        "clsid": "{Tiny_Tim}",
-        "name": "Tiny Tim air-to-ground Rocket",
-        "weight": 569,
+        "clsid": "{vwv_tinytim}",
+        "name": "[VWV]Tiny Tim",
+        "weight": 50,
     }
     ab_212_cable = {
         "clsid": "{ab_212_cable}",
@@ -128,6 +128,31 @@ class WeaponsVWV:
         "clsid": "{SH2F_FUEL_TANK_120R}",
         "name": "SH2F Fuel Tank 120 gallons R",
         "weight": 245.428515,
+    }
+    M36_Incendiary = {
+        "clsid": "{m36}",
+        "name": "M36 - 100lb Incendiary Bomb LD",
+        "weight": 31.7514659,
+    }
+    M36_Rack = {
+        "clsid": "{m36_rack}",
+        "name": "2 x M36 - 100lb Incendiary Bomb LD",
+        "weight": 83.5029318,
+    }
+    B57G_Bay_Mk_82 = {
+        "clsid": "{b57g_bay_mk82}",
+        "name": "6 x Mk-82 - 500lb GP Bomb LD",
+        "weight": 1368,
+    }
+    B57G_Bay_GBU_12 = {
+        "clsid": "{b57g_bay_gbu12}",
+        "name": "6 x GBU-12 - 500lb Laser Guided Bomb",
+        "weight": 1662,
+    }
+    B57G_Bay_M36 = {
+        "clsid": "{b57g_bay_m36}",
+        "name": "6 x M36 - 100lb Incendiary Bomb LD",
+        "weight": 190.5087954,
     }
     SH2F_MAD = {
         "clsid": "{SH2F_MAD}",
@@ -1579,6 +1604,18 @@ class ATCH_Heavy(unittype.ShipType):
 
 
 @shipmod
+class ATC_Cargo(unittype.ShipType):
+    id = "ATC_Cargo"
+    name = "[VWV] ATC(C) Tango"
+    plane_num = 0
+    helicopter_num = 1
+    parking = 0
+    detection_range = 5000
+    threat_range = 3000
+    air_weapon_dist = 3000
+
+
+@shipmod
 class CCB(unittype.ShipType):
     id = "CCB"
     name = "[VWV] CCB Charlie"
@@ -1595,8 +1632,8 @@ class USS_New_Jersey(unittype.ShipType):
     helicopter_num = 1
     parking = 1
     detection_range = 130000
-    threat_range = 14630
-    air_weapon_dist = 14630
+    threat_range = 16642
+    air_weapon_dist = 16642
 
 
 @shipmod
@@ -1606,9 +1643,9 @@ class USS_Oklahoma_City(unittype.ShipType):
     plane_num = 0
     helicopter_num = 1
     parking = 1
-    detection_range = 130000
-    threat_range = 14630
-    air_weapon_dist = 14630
+    detection_range = 480000
+    threat_range = 160000
+    air_weapon_dist = 160000
 
 
 @shipmod
@@ -1619,8 +1656,8 @@ class USS_Bon_Homme_Richard(unittype.ShipType):
     helicopter_num = 8
     parking = 2
     detection_range = 28000
-    threat_range = 15000
-    air_weapon_dist = 15000
+    threat_range = 16642
+    air_weapon_dist = 16642
 
 
 @shipmod
@@ -1631,8 +1668,8 @@ class Essex_SCB125(unittype.ShipType):
     helicopter_num = 8
     parking = 2
     detection_range = 28000
-    threat_range = 15000
-    air_weapon_dist = 15000
+    threat_range = 16642
+    air_weapon_dist = 16642
 
 
 @shipmod
@@ -1654,9 +1691,9 @@ class USS_Enterprise_1969(unittype.ShipType):
     plane_num = 36
     helicopter_num = 12
     parking = 4
-    detection_range = 50000
-    threat_range = 25000
-    air_weapon_dist = 25000
+    detection_range = 250000
+    threat_range = 27000
+    air_weapon_dist = 27000
 
 
 @shipmod
@@ -1676,8 +1713,8 @@ class USS_Radford(unittype.ShipType):
     id = "USS Radford"
     name = "[VWV] DD-446 USS Radford"
     detection_range = 45000
-    threat_range = 18650
-    air_weapon_dist = 18650
+    threat_range = 16642
+    air_weapon_dist = 16642
 
 
 @shipmod
@@ -1685,8 +1722,8 @@ class USS_Mullany(unittype.ShipType):
     id = "USS Mullany"
     name = "[VWV] DD-528 USS Mullany"
     detection_range = 45000
-    threat_range = 18650
-    air_weapon_dist = 18650
+    threat_range = 16642
+    air_weapon_dist = 16642
 
 
 @shipmod
@@ -1706,8 +1743,8 @@ class USS_Sumner(unittype.ShipType):
     helicopter_num = 1
     parking = 1
     detection_range = 45000
-    threat_range = 18650
-    air_weapon_dist = 18650
+    threat_range = 16642
+    air_weapon_dist = 16642
 
 
 @shipmod
@@ -1718,8 +1755,8 @@ class USS_Laffey(unittype.ShipType):
     helicopter_num = 1
     parking = 1
     detection_range = 45000
-    threat_range = 18650
-    air_weapon_dist = 18650
+    threat_range = 16642
+    air_weapon_dist = 16642
 
 
 @shipmod
@@ -1736,8 +1773,8 @@ class USS_Maddox_T(unittype.ShipType):
     id = "USS Maddox T"
     name = "[VWV] DD-731 USS Maddox Tonkin Incident"
     detection_range = 45000
-    threat_range = 18650
-    air_weapon_dist = 18650
+    threat_range = 16642
+    air_weapon_dist = 16642
 
 
 @shipmod
@@ -1745,8 +1782,8 @@ class USS_Forrest_Sherman(unittype.ShipType):
     id = "USS Forrest Sherman"
     name = "[VWV] DD-931 USS Forrest Sherman"
     detection_range = 45000
-    threat_range = 18650
-    air_weapon_dist = 18650
+    threat_range = 15728
+    air_weapon_dist = 15728
 
 
 @shipmod
@@ -1754,8 +1791,8 @@ class USS_Bigelow(unittype.ShipType):
     id = "USS Bigelow"
     name = "[VWV] DD-942 USS Bigelow"
     detection_range = 45000
-    threat_range = 18650
-    air_weapon_dist = 18650
+    threat_range = 15728
+    air_weapon_dist = 15728
 
 
 @shipmod
@@ -1763,8 +1800,8 @@ class USS_Epperson(unittype.ShipType):
     id = "USS Epperson"
     name = "[VWV] DD-719 USS Epperson"
     detection_range = 45000
-    threat_range = 18650
-    air_weapon_dist = 18650
+    threat_range = 16642
+    air_weapon_dist = 16642
 
 
 @shipmod
@@ -1772,8 +1809,8 @@ class USS_Everett_F_Larson(unittype.ShipType):
     id = "USS Everett F Larson"
     name = "[VWV] DD-830 USS Everett F. Larson"
     detection_range = 45000
-    threat_range = 18650
-    air_weapon_dist = 18650
+    threat_range = 16642
+    air_weapon_dist = 16642
 
 
 @shipmod
@@ -1784,8 +1821,8 @@ class USS_Knox(unittype.ShipType):
     helicopter_num = 1
     parking = 1
     detection_range = 45000
-    threat_range = 18650
-    air_weapon_dist = 18650
+    threat_range = 14155
+    air_weapon_dist = 14155
 
 
 @shipmod
@@ -1796,8 +1833,8 @@ class USS_Gray(unittype.ShipType):
     helicopter_num = 1
     parking = 1
     detection_range = 45000
-    threat_range = 18650
-    air_weapon_dist = 18650
+    threat_range = 27000
+    air_weapon_dist = 27000
 
 
 @shipmod
@@ -1808,10 +1845,59 @@ class USS_Kirk(unittype.ShipType):
     helicopter_num = 1
     parking = 1
     detection_range = 45000
-    threat_range = 18650
-    air_weapon_dist = 18650
+    threat_range = 14155
+    air_weapon_dist = 14155
 
 
+@shipmod
+class USS_Bradley_1969(unittype.ShipType):
+    id = "USS Bradley 1969"
+    name = "[VWV] DE-1041 USS Bradley 1969"
+    plane_num = 0
+    helicopter_num = 1
+    parking = 1
+    detection_range = 296000
+    threat_range = 16642
+    air_weapon_dist = 16642
+
+
+@shipmod
+class USS_Sample_1969(unittype.ShipType):
+    id = "USS Sample 1969"
+    name = "[VWV] DE-1048 USS Sample 1969"
+    plane_num = 0
+    helicopter_num = 1
+    parking = 1
+    detection_range = 296000
+    threat_range = 16642
+    air_weapon_dist = 16642
+
+
+@shipmod
+class USS_Brooke_1969(unittype.ShipType):
+    id = "USS Brooke 1969"
+    name = "[VWV] DEG-1 USS Brooke 1969"
+    plane_num = 0
+    helicopter_num = 1
+    parking = 1
+    detection_range = 296000
+    threat_range = 29630
+    air_weapon_dist = 29630
+
+
+@shipmod
+class USS_Sacramento_1968(unittype.ShipType):
+    id = "USS Sacramento 1968"
+    name = "[VWV] AOE-1 USS Sacramento"
+    plane_num = 0
+    helicopter_num = 1
+    parking = 1
+    detection_range = 130000
+    threat_range = 14630
+    air_weapon_dist = 14630
+
+
+# IX-514 left VWV in 3.3.0 (now in Cold War Vessels); kept so older saves load.
 @shipmod
 class IX514_Unarmed(unittype.ShipType):
     id = "[VWV] IX514 (unarmed)"
@@ -2316,7 +2402,7 @@ class vwv_rf101b(PlaneType):
     charge_total = 0
     chaff_charge_size = 0
     flare_charge_size = 0
-    category = "Reconnaissance"  # {78EFB7A2-FD52-4b57-A6A6-3BF0E1D6555F}
+    category = "Interceptor"
     radio_frequency = 127.5
 
     livery_name = "VWV_RF101B"  # from type
@@ -2325,6 +2411,69 @@ class vwv_rf101b(PlaneType):
 
     tasks = [task.Reconnaissance, task.AFAC, task.CAS]
     task_default = task.Reconnaissance
+
+
+@planemod
+class vwv_b_57g(PlaneType):
+    id = "vwv_b-57g"
+    height = 4.7
+    width = 19.2
+    length = 21.29
+    fuel_max = 5500
+    max_speed = 864
+
+    livery_name = "VWV_B-57G"  # from type
+
+    class Pylon1:
+        Mk_82___500lb_GP_Bomb_LD = (1, Weapons.Mk_82___500lb_GP_Bomb_LD)
+        GBU_12___500lb_Laser_Guided_Bomb = (
+            1,
+            Weapons.GBU_12___500lb_Laser_Guided_Bomb,
+        )
+        M36_Incendiary = (1, WeaponsVWV.M36_Incendiary)
+        M36_Rack = (1, WeaponsVWV.M36_Rack)
+
+    class Pylon2:
+        Mk_82___500lb_GP_Bomb_LD = (2, Weapons.Mk_82___500lb_GP_Bomb_LD)
+        GBU_12___500lb_Laser_Guided_Bomb = (
+            2,
+            Weapons.GBU_12___500lb_Laser_Guided_Bomb,
+        )
+        M36_Incendiary = (2, WeaponsVWV.M36_Incendiary)
+        M36_Rack = (2, WeaponsVWV.M36_Rack)
+
+    class Pylon3:
+        Mk_82___500lb_GP_Bomb_LD = (3, Weapons.Mk_82___500lb_GP_Bomb_LD)
+        GBU_12___500lb_Laser_Guided_Bomb = (
+            3,
+            Weapons.GBU_12___500lb_Laser_Guided_Bomb,
+        )
+        M36_Incendiary = (3, WeaponsVWV.M36_Incendiary)
+        M36_Rack = (3, WeaponsVWV.M36_Rack)
+
+    class Pylon4:
+        Mk_82___500lb_GP_Bomb_LD = (4, Weapons.Mk_82___500lb_GP_Bomb_LD)
+        GBU_12___500lb_Laser_Guided_Bomb = (
+            4,
+            Weapons.GBU_12___500lb_Laser_Guided_Bomb,
+        )
+        M36_Incendiary = (4, WeaponsVWV.M36_Incendiary)
+        M36_Rack = (4, WeaponsVWV.M36_Rack)
+
+    class Pylon5:
+        B57G_Bay_Mk_82 = (5, WeaponsVWV.B57G_Bay_Mk_82)
+        B57G_Bay_GBU_12 = (5, WeaponsVWV.B57G_Bay_GBU_12)
+        B57G_Bay_M36 = (5, WeaponsVWV.B57G_Bay_M36)
+
+    pylons: Set[int] = {1, 2, 3, 4, 5}
+
+    tasks = [
+        task.GroundAttack,
+        task.CAS,
+        task.RunwayAttack,
+        task.Reconnaissance,
+    ]
+    task_default = task.GroundAttack
 
 
 @planemod
@@ -2634,6 +2783,15 @@ class vwv_vn_guardTower(unittype.VehicleType):
     detection_range = 1000
     threat_range = 500
     air_weapon_dist = 500
+
+
+@vehiclemod
+class VWV_DSHK_HMG(unittype.VehicleType):
+    id = "VWV_DSHK_HMG"
+    name = "[VWV] DShK HMG"
+    detection_range = 5000
+    threat_range = 1800
+    air_weapon_dist = 1800
 
 
 @vehiclemod
@@ -2981,7 +3139,7 @@ class _vap_loudspeakersVietnam(unittype.VehicleType):
 @vehiclemod
 class vap_vc_zil(unittype.VehicleType):
     id = "vap_vc_zil"
-    name = "VAP VC Zil 130 Armed"
+    name = "VAP VC Zil 130"
     detection_range = 750
     threat_range = 500
     air_weapon_dist = 500
@@ -3002,7 +3160,7 @@ class vwv_cgo_usConex(unittype.StaticType):
     name = "[VWV] US Conex (half), Cargo"
     shape_name = "vwv_us_connex"
     category = "Cargos"
-    rate = 10
+    rate = 2
     can_cargo = True
 
 
@@ -3012,7 +3170,37 @@ class vwv_cgo_usBlu82C130(unittype.StaticType):
     name = "[VWV] US blu82 for C130, Cargo"
     shape_name = "vwv_us_blu82_c130"
     category = "Cargos"
-    rate = 10
+    rate = 2
+    can_cargo = True
+
+
+@cargomod
+class vwv_cgo_bedford_MWD(unittype.StaticType):
+    id = "vwv_cgo_bedford_MWD"
+    name = "[VWV] Bedfort MWD, Cargo"
+    shape_name = "vwv_bedford_mwd_cargo"
+    category = "Cargos"
+    rate = 4
+    can_cargo = True
+
+
+@cargomod
+class vwv_cgo_mutt(unittype.StaticType):
+    id = "vwv_cgo_mutt"
+    name = "[VWV] Mutt, Cargo"
+    shape_name = "vwv_mutt_cargo"
+    category = "Cargos"
+    rate = 3
+    can_cargo = True
+
+
+@cargomod
+class vwv_cgo_mule(unittype.StaticType):
+    id = "vwv_cgo_mule"
+    name = "[VWV] Mule, Cargo"
+    shape_name = "vwv_mule_cargo"
+    category = "Cargos"
+    rate = 3
     can_cargo = True
 
 

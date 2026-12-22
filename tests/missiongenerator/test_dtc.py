@@ -1028,7 +1028,12 @@ def test_generator_skips_a_builder_that_returns_none(
 
 
 def test_the_plain_f14b_and_the_super_hornets_take_no_cartridge() -> None:
-    assert set(CARTRIDGE_BUILDERS) == {"FA-18C_hornet", "F-16C_50", "F-14BU"}
+    assert set(CARTRIDGE_BUILDERS) == {
+        "FA-18C_hornet",
+        "F-16C_50",
+        "F-14BU",
+        "AH-64D_BLK_II",
+    }
 
 
 def _orbit_track(callsign: str, kind: str, length_m: float) -> Any:

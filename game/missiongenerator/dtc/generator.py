@@ -1,7 +1,7 @@
 """DTC cartridge generation pass.
 
 Builds one cartridge **per blue client flight** of a DTC-capable airframe
-(FA-18C, F-16C and F-14B(U)) and binds it to the flight's client units, loaded at spawn
+(FA-18C, F-16C, F-14B(U) and AH-64D) and binds it to the flight's client units, loaded at spawn
 or waiting on the jet's DTC page for the pilot. Per-flight rather than per-type
 because the orbit, the attack lane, the recovery aids and the nearest tanker are
 the flight's own. The route is not in it: the jet's steerpoints come from the
@@ -19,6 +19,11 @@ from typing import TYPE_CHECKING, Callable, Optional
 
 from dcs.mission import Mission
 
+from game.missiongenerator.dtc.apache import (
+    APACHE_SECTIONS,
+    APACHE_UNIT_TYPE,
+    build_apache_cartridge,
+)
 from game.missiongenerator.dtc.cartridge import DtcCartridge
 from game.missiongenerator.dtc.hornet import (
     HORNET_SECTIONS,
@@ -55,6 +60,7 @@ CARTRIDGE_BUILDERS: dict[str, CartridgeBuilder] = {
     HORNET_UNIT_TYPE: build_hornet_cartridge,
     VIPER_UNIT_TYPE: build_viper_cartridge,
     TOMCAT_UNIT_TYPE: build_tomcat_cartridge,
+    APACHE_UNIT_TYPE: build_apache_cartridge,
 }
 
 #: DCS unit type id -> the sections its cartridge can carry (option -> label).
@@ -62,6 +68,7 @@ CARTRIDGE_SECTIONS: dict[str, dict[str, str]] = {
     HORNET_UNIT_TYPE: HORNET_SECTIONS,
     VIPER_UNIT_TYPE: VIPER_SECTIONS,
     TOMCAT_UNIT_TYPE: TOMCAT_SECTIONS,
+    APACHE_UNIT_TYPE: APACHE_SECTIONS,
 }
 
 

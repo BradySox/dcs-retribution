@@ -1102,7 +1102,7 @@ class Settings:
         ),
     )
     dtc_cartridge_loading: DtcCartridgeLoading = choices_option(
-        "DTC data cartridges (F/A-18C, F-16C, F-14B(U))",
+        "DTC data cartridges (F/A-18C, F-16C, F-14B(U), AH-64D)",
         page=MISSION_GENERATOR_PAGE,
         section=GAMEPLAY_SECTION,
         choices={v.value: v for v in DtcCartridgeLoading},
